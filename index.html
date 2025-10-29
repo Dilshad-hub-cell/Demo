@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammed Dilshad K A | MD TUTOR</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;700&amp;display=swap" rel="stylesheet">
+<style type="text/css" id="dcoder_stylesheet">/* Color Palette */
+:root {
+    --bg-color: #1a1a2e; /* Deep dark blue/purple */
+    --primary-color: #00bcd4; /* Bright Cyan - for highlights */
+    --secondary-color: #ff4081; /* Pink/Red - for accents */
+    --text-color: #ffffff;
+}
+
+/* Base Styles */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    margin: 0;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* Background Animation Setup */
+#particles-js {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background-color: var(--bg-color);
+    z-index: 1; /* Keep content above particles */
+}
+
+.main-content {
+    position: relative;
+    z-index: 2; /* Content layer */
+    padding-bottom: 50px;
+}
+
+/* Header & Navigation */
+header {
+    text-align: center;
+    padding: 30px 20px 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.profile-card .name {
+    font-size: 2.5em;
+    font-weight: 700;
+    color: var(--primary-color);
+    letter-spacing: 2px;
+    text-shadow: 0 0 10px rgba(0, 188, 212, 0.5); /* Subtle Neon Glow */
+}
+
+.profile-card .designation {
+    font-size: 1.1em;
+    color: rgba(255, 255, 255, 0.7);
+    margin-bottom: 20px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.nav-item {
+    color: var(--text-color);
+    text-transform: uppercase;
+    padding: 5px 0;
+    transition: color 0.3s, border-bottom 0.3s;
+}
+
+.nav-item:hover {
+    color: var(--secondary-color);
+    border-bottom: 2px solid var(--secondary-color);
+}
+
+/* Sections */
+section {
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 40px;
+    background-color: rgba(0, 0, 0, 0.3); /* Semi-transparent overlay */
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+h1, h2 {
+    color: var(--primary-color);
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.highlight {
+    color: var(--secondary-color);
+    font-weight: 700;
+}
+
+/* Call to Action Button */
+.cta-button {
+    display: block;
+    width: 250px;
+    margin: 30px auto 0;
+    padding: 15px;
+    background-color: var(--secondary-color);
+    color: var(--text-color);
+    text-align: center;
+    text-transform: uppercase;
+    border-radius: 5px;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.cta-button:hover {
+    background-color: #ff6e9f;
+    transform: translateY(-3px); /* Hover Animation */
+    box-shadow: 0 5px 15px rgba(255, 64, 129, 0.5);
+}
+
+/* Social Links */
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.social-icon {
+    padding: 10px 20px;
+    border-radius: 50px;
+    font-weight: 700;
+    transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+.youtube {
+    background-color: #ff0000;
+}
+.youtube:hover {
+    box-shadow: 0 0 15px #ff0000;
+}
+
+.instagram {
+    background-color: #e1306c;
+}
+.instagram:hover {
+    box-shadow: 0 0 15px #e1306c;
+}
+
+/* Simple Fade-In Animation (Dynamic Look) */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.fade-in {
+    animation: fadeIn 1s ease-out;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    font-size: 0.8em;
+    color: rgba(255, 255, 255, 0.5);
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+</style></head>
+<body>
+
+    <div id="particles-js"></div>
+
+    <div class="main-content">
+        <header>
+            <div class="profile-card">
+                <div class="name">MUHAMMED DILSHAD K A</div>
+                <div class="designation">Web Developer | Tech Educator</div>
+            </div>
+            
+            <nav>
+                <a href="#about" class="nav-item">About</a>
+                <a href="#social" class="nav-item">Connect</a>
+            </nav>
+        </header>
+
+        <section id="hero" class="fade-in">
+            <h1>Welcome to <span class="highlight">MD TUTOR</span></h1>
+            <p>Mastering Technology, One Video at a Time.</p>
+            <a href="https://www.youtube.com/@MDTUTOR" target="_blank" class="cta-button">
+                Visit YouTube Channel
+            </a>
+        </section>
+
+        <section id="about" class="fade-in">
+            <h2>Who I Am</h2>
+            <div class="info-grid">
+                <p><strong>Name:</strong> Muhammed Dilshad K A</p>
+                <p><strong>Location:</strong> Mukkam, Kozhikode</p>
+                <p><strong>Profession:</strong> Web Development &amp; Content Creation</p>
+            </div>
+        </section>
+
+        <section id="social" class="fade-in">
+            <h2>Let's Connect</h2>
+            <div class="social-links">
+                <a href="https://www.youtube.com/@MDTUTOR" target="_blank" class="social-icon youtube">YouTube</a>
+                <a href="https://instagram.com/mhddil.shad" target="_blank" class="social-icon instagram">Instagram</a>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        © 2025 Muhammed Dilshad. All Rights Reserved.
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+
+
+<script type="text/javascript" id="dcoder_script">// Function to initialize particles.js
+function initializeParticles() {
+    particlesJS('particles-js', {
+        "particles": {
+            "number": {
+                "value": 80, // Number of particles
+                "density": {
+                    "enable": true,
+                    "value_area": 800
+                }
+            },
+            "color": {
+                "value": "#00bcd4" // Primary Color (Cyan)
+            },
+            "shape": {
+                "type": "circle",
+                "stroke": {
+                    "width": 0,
+                    "color": "#ff4081"
+                }
+            },
+            "opacity": {
+                "value": 0.5,
+                "random": false,
+                "anim": {
+                    "enable": false
+                }
+            },
+            "size": {
+                "value": 3,
+                "random": true,
+                "anim": {
+                    "enable": false
+                }
+            },
+            "line_linked": {
+                "enable": true,
+                "distance": 150,
+                "color": "#ff4081", // Secondary Color (Pink/Red)
+                "opacity": 0.4,
+                "width": 1
+            },
+            "move": {
+                "enable": true,
+                "speed": 2, // Speed of movement
+                "direction": "none",
+                "random": false,
+                "straight": false,
+                "out_mode": "out",
+                "bounce": false,
+                "attract": {
+                    "enable": false,
+                }
+            }
+        },
+        "interactivity": {
+            "detect_on": "canvas",
+            "events": {
+                "onhover": {
+                    "enable": true,
+                    "mode": "repulse" // Particles move away on hover
+                },
+                "onclick": {
+                    "enable": true,
+                    "mode": "push" // New particles appear on click
+                },
+                "resize": true
+            }
+        },
+        "retina_detect": true
+    });
+}
+
+// Call the function to run the animation on load
+document.addEventListener('DOMContentLoaded', initializeParticles);
+</script></body></html>
